@@ -1,10 +1,5 @@
-import axios from "axios";
+import api from "./axios";
 
-// base url for short and clean code
-const api = axios.create({
-    baseURL: "http://localhost:3000",
-    withCredentials: true
-});
 
 /**
  * @description service to generate interview report based on user self description, resume and job description.
